@@ -1,0 +1,82 @@
+.footer {
+  text-align: center;
+  padding: 30px 20px;
+  border-top: 2px solid black;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Allows wrapping on small screens */
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Enables stacking on smaller screens */
+}
+
+.name {
+  font-family: "Philosopher", sans-serif;
+  font-weight: bold;
+  font-size: 18px;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.contact {
+  font-family: "Philosopher", sans-serif;
+  font-weight: bold;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  padding-right: 20px;
+}
+
+.icons {
+  display: flex;
+  gap: 10px;
+  margin-left: 10px;
+}
+
+.icons img {
+  width: 30px;
+}
+
+/* Responsive Design for iPhone 12 Pro (390x844) */
+@media screen and (max-width: 430px) {
+  .footer {
+    flex-direction: column; /* Stack elements vertically */
+    align-items: center;
+    text-align: center;
+    padding: 20px 10px; /* Reduce padding */
+  }
+
+  .container {
+    flex-direction: column;
+    gap: 10px; /* Add spacing between stacked items */
+    text-align: center;
+  }
+
+  .name {
+    font-size: 16px; /* Reduce font size */
+    padding-left: 0; /* Remove unnecessary padding */
+  }
+
+  .contact {
+    font-size: 14px; /* Adjust font size */
+    flex-direction: column; /* Stack text and icons */
+    align-items: center;
+    padding-right: 0;
+  }
+
+  .icons {
+    margin-left: 0; /* Center icons */
+    gap: 8px; /* Reduce spacing */
+  }
+
+  .icons img {
+    width: 25px; /* Scale down icons slightly */
+  }
+}
